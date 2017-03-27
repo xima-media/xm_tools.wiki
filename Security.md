@@ -26,7 +26,7 @@ FeUser::getUid();
 // Get fe_user data  
 FeUser::getUser();
 
-// Get the whole fe_user data   
+// Get the fe_user username   
 FeUser::getUser('username');
 
 // Get the whole fe_user group data  
