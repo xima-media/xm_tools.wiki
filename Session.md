@@ -3,7 +3,7 @@
 The class Session is a simple interface to TYPO3 Extbase fe_user sessions.
 
 ## Usage
-```php
+```php  
 // write data into session
 Session::set('your-data-key', $data);
 
@@ -16,8 +16,8 @@ if (true == Session::has('your-data-key')) {
 Session::remove('your-data-key');
 ```
 
-## Mehtodes
-´´´php
+## Methodes
+```php
 // Write data into session  
 Session::set('your-data-key', $data); 
   
@@ -38,4 +38,4 @@ Session::fetch();
 
 // Delete fe_user session data from database  
 Session::delete();
-´´´
+```
