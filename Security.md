@@ -3,7 +3,7 @@
 
 ## <a name="FeUser">FeUser</a>
 
-The class FeUser is a simple interface to TYPO3 Extbase fe_user (`$GLOBALS['TSFE']->fe_user`).
+The class FeUser is a simple interface for TYPO3 `$GLOBALS['TSFE']->fe_user`.
 
 ## Methodes
 ```php
