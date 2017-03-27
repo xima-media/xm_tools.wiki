@@ -5,7 +5,7 @@
 
 The class FeUser is a simple interface for TYPO3 `$GLOBALS['TSFE']->fe_user`.
 
-## Methodes
+### Methodes
 ```php
 // Check whether fe_user exists  
 FeUser::isFeUser();
