@@ -3,10 +3,10 @@
 
 ## FeUser
 
-The class FeUser is a simple interface to TYPO3 Extbase fe_user ($GLOBALS['TSFE']->fe_user).
+The class FeUser is a simple interface to TYPO3 Extbase fe_user (`$GLOBALS['TSFE']->fe_user`).
 
 ## Methodes
-´´´php
+```php
 // Check whether fe_user exists  
 FeUser::isFeUser();
 
@@ -33,4 +33,4 @@ FeUser::hasRole($role);
 
 // Check whether fe_user is authenticated and has given role id  
 FeUser::hasRoleId('role-id'');
-´´´
+```
