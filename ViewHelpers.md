@@ -47,7 +47,21 @@ This ViewHelpers implodes an array with given glue. It is basically equal to PHP
 ```
 
 # GetCategoriesViewHelper
-@todo Describe
+This ViewHelper returns the child categories of a given category including an options array for use within a select field.
+## Example
+```html
+{namespace xmTools = Xima\XmTools\ViewHelpers}
+<xmTools:getCategories parentCategory="{rootCategoryUid}" firstOptionLabel="--Please choose--" as="categories">
+    <f:form.select name="category" options="{categories.options}"/>
+</xmTools:getCategories>
+
+<!-- Inline Usage -->
+{xmTools:getCategories(parentCategory: rootCategoryUid, as: 'categories')}
+```
+## Arguments
+* parentCategory: uid of the category in question, Type: integer
+* firstOptionLabel: Label of the first option in the options array which appears as first entry within the select field ('parent' (Default) for the Label of the parent category, 'none': no option with value = 0 will be rendered, '<your_own_string>' (any custom string)), Type: string
+* as: If specified, a template variable with this name containing the requested data will be inserted instead of returning it. Type: string
 
 # ResponsiveImageViewHelper
 @todo Describe
