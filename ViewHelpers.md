@@ -1,6 +1,22 @@
 # Media
 ## EmbedUrlViewHelper
-@todo Describe
+This ViewHelper returns the Embed-URL (and only the URL) of a Youtube or Vimeo video from an Object (Domain Model or FAL Resource) or from an Array.
+```html
+{namespace xmTools = Xima\XmTools\ViewHelpers}
+
+<xmTools:media.embedUrl file="{mediaObject}">
+    <!-- tag content - may be ignored! -->
+</xmTools:media.embedUrl>
+
+<!-- Inline Notation (probably the standard use case): -->
+{xmTools:media.embedUrl(file: mediaObject)}
+```
+### Example
+```html
+<div class="video-click" data-src="{xmTools:media.embedUrl(file: media)}" data-title="{media.title}">
+    <f:image image="{media}" alt="{media.alt}" />
+</div>
+```
 
 # Object
 
