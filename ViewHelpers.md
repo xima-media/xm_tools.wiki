@@ -46,6 +46,11 @@ This ViewHelpers implodes an array with given glue. It is basically equal to PHP
 <xmTools:object.ArrayImplode glue=", " array="{someArray}", functionOrKey="string|int">
 ```
 
+Inline notation:
+```html
+{xmTools:object.arrayImplode(glue: ', ' array: someArray, functionOrKey: 'string|int')}
+```
+
 # GetCategoriesViewHelper
 This ViewHelper returns the child categories of a given category including an options array for use within a select field.
 ## Example
