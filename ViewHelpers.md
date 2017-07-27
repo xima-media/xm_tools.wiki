@@ -1,3 +1,12 @@
+# Focuspoint
+## BackgroundPositionViewHelper
+This ViewHelper is for use with EXT:focuspoint. It returns CSS inline style for the background-position which is calculated by the focuspoint coordinates of the image (see Extension Documentation).
+```html
+{namespace xmTools = Xima\XmTools\ViewHelpers}
+
+<!-- Inline Notation (probably the standard use case): -->
+{xmTools:focuspoint.backgroundPosition(focus_point_x: image.properties.focus_point_x, focus_point_y: image.properties.focus_point_y)}
+```
 # Media
 ## EmbedUrlViewHelper
 This ViewHelper returns the Embed-URL (and only the URL) of a Youtube or Vimeo video from an Object (Domain Model or FAL Resource) or from an Array.
