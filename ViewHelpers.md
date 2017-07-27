@@ -7,6 +7,17 @@ This ViewHelper is for use with EXT:focuspoint. It returns CSS inline style for 
 <!-- Inline Notation (probably the standard use case): -->
 {xmTools:focuspoint.backgroundPosition(focus_point_x: image.properties.focus_point_x, focus_point_y: image.properties.focus_point_y)}
 ```
+### Example
+```html
+<figure class="skd-image-header-inner" {xmTools:focuspoint.backgroundPosition(focus_point_x: image.properties.focus_point_x, focus_point_y: image.properties.focus_point_y)}>
+            <xmTools:responsiveImage image="{image}"
+                                     title="{image.title}"
+                                     alt="{image.alternative}"
+                                     treatIdAsReference="1"
+                                     sizes="{settings.xmTools.responsiveImage.sizes.museumheadimage}"
+                                     additionalAttributes="{data-image-bg:data-image-bg}" />
+        </figure>
+```
 # Media
 ## EmbedUrlViewHelper
 This ViewHelper returns the Embed-URL (and only the URL) of a Youtube or Vimeo video from an Object (Domain Model or FAL Resource) or from an Array.
