@@ -38,7 +38,7 @@ lib.fluidContent {
 
 Sometimes images need a fixed ratio of width to height to meet the design requirements.
 
-Example: Screenshot Ausstellungsliste SKD
+Example: 
 
 For this use case you specify an additional property within the sizes array: "ratio".
 The ratio property is a floating number representing the desired aspect ratio, e.g. 1.5 for the ratio 3:2.
