@@ -6,3 +6,4 @@ XIMA Tools Cookbook
   * [FeUser](Security#feuser)
 * [Session](Session)
 * [ViewHelpers](ViewHelpers)
+  * [ResponsiveImageViewHelper](ResponsiveImageViewHelper)
