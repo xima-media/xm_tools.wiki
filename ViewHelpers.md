@@ -89,4 +89,4 @@ This ViewHelper returns the child categories of a given category including an op
 * as: If specified, a template variable with this name containing the requested data will be inserted instead of returning it. Type: string
 
 # ResponsiveImageViewHelper
-@todo Describe
+See [detailed description](https://github.com/xima-media/xm_tools/wiki/ResponsiveImage-ViewHelper)
