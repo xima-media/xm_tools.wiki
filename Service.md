@@ -2,7 +2,7 @@
 This class extends TYPO3's own mailing possibilities.
 
 ## Usage
-```
+```php
 /** @var \Xima\XmTools\Service\SendMail $sendMail */
 $sendMail = $this->objectManager->get(SendMail::class);
 $sendMail->setMailContentType('text/html');
@@ -22,6 +22,6 @@ $sendMail->sendTemplateEmail(
 ```
 ## Methods
 To send an e-mail with an attachment
-```
+```php
 $sendMail->setAttachment({path to file});
 ```
