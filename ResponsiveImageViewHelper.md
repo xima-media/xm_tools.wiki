@@ -65,6 +65,7 @@ plugin.tx_xmskdbasismodul.settings {
                     4 = 485
                 }
                 ratio = 0.7626
+                mode = c
             }
             ## Sonderausstellungen
             special < .permanent
