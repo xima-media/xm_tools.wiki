@@ -7,3 +7,4 @@ XIMA Tools Cookbook
 * [Session](Session)
 * [ViewHelpers](ViewHelpers)
   * [ResponsiveImageViewHelper](ResponsiveImageViewHelper)
+      * [Responsive Images the JavaScript](https://github.com/xima-media/xm_tools/wiki/Responsive-Images---the-JavaScript)
