@@ -36,7 +36,7 @@ var XIMA = require("exports-loader?XIMA!./typo3conf/ext/xm_tools/Resources/Publi
 Run the script:
 ```js
 // jQuery-selectors (CSS-Selector-Syntax)
-var wrapperSelector = 'figure'; // wrapper-element which defines the width a image should be rendered.
+var wrapperSelector = 'figure'; // wrapper-element which defines the width an image should be rendered.
 var imageSelector = 'img[data-srcset]'; // default
 
 XIMA.api.responsiveImages.run(wrapperSelector, imageSelector);
