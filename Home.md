@@ -8,3 +8,4 @@ XIMA Tools Cookbook
 * [ViewHelpers](ViewHelpers)
   * [ResponsiveImageViewHelper](ResponsiveImageViewHelper)
       * [the JavaScript](https://github.com/xima-media/xm_tools/wiki/Responsive-Images---the-JavaScript)
+* [Backend Features](Backend-Features)
