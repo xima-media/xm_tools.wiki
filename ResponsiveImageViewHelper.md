@@ -131,7 +131,7 @@ plugin.tx_xmskdbasismodul.settings {
 }
 ````
 
-# 4. Exclude Image Types (e.g. gifs)
+# Exclude Image Types (e.g. gifs)
 
 It can happen that certain files (.gif, .png, ...) should not be considered by the Viewhelper. Therefore the TypoScript configuration of the extension can be extended by the attribute 'dontRegenerateFileFormats'. In this attribute all file formats can be specified as comma separated list, which should not be considered.
 
