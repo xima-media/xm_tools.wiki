@@ -131,14 +131,14 @@ plugin.tx_xmskdbasismodul.settings {
 }
 ````
 
-## 4. Exclude Image Types (e.g. gifs)
+# 4. Exclude Image Types (e.g. gifs)
 
-Es kann vorkommen, dass bestimmte Dateien (.gif, .png, ...) durch den Viewhelper nicht berücksichtigt werden sollen.  Dafür kann die Typoscript Konfiguration der Extension um das Attribut 'dontRegenerateFileFormats' erweitert werden. Darin können als Komma separierte Liste alle Dateiformate angegeben werden, welche nicht beachtet werden sollen.
+It can happen that certain files (.gif, .png, ...) should not be considered by the Viewhelper. Therefore the TypoScript configuration of the extension can be extended by the attribute 'dontRegenerateFileFormats'. In this attribute all file formats can be specified as comma separated list, which should not be considered.
 
-# General Notice regarding **animated .gif-Files**
+### General Notice regarding **animated .gif-Files**
 Processed Images cannot be animated. If GIFs are processed, critical properties will be lost and an animation is no longer possible. To allow animated GIFs, they have to be added to the list of 'dontRegenerateFileFormats'. Keep in mind, that this will most likely break the layout in the frontend and adjustments must be made to the CSS.
 
-# TypoScript Configuration
+### TypoScript Configuration
 
 ````
 plugin.tx_xmtools {
